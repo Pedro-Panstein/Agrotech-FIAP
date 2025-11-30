@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet" />
+    <link rel="stylesheet" href="../css/style.css" />
+    <link rel="icon" type="image/png" href="../assets/favicon.ico" />
+    <script defer src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script defer src="../js/script.js"></script>
+    <title>Financeiro</title>
+</head>
+
+<body onload="loadPageUsername()" class="main-background-color">
+    <header class="navbar navbar-expand-lg p-2">
+        <div class="container-fluid">
+            <div class="navbar-brand d-flex align-items-center gap-3">
+                <img src="../assets/logo.png" alt="Logo AC" width="90" height="80" class="p-1" />
+                <span class="separator_bar mx-2 d-none d-md-inline"></span>
+                <span class="agro-title fw-bold d-none d-md-inline">AGRO CONNECT</span>
+            </div>
+
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
+                aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                <img src="../assets/hamburger-bar.svg" width="50" height="50" />
+            </button>
+
+            <div class="collapse navbar-collapse justify-content-end" id="navbarNav">
+                <ul class="navbar-nav">
+                    <li class="nav-item">
+                        <a class="nav-link" href="../index.html">Início</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link text-decoration-underline" href="../pages/financeiro.html">Financeiro</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="../pages/vendas.html">Vendas</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </header>
+
+    <main class="bg h-auto p-4 p-md-5 d-flex flex-column gap-5">
+        <div>
+            <h2 class="fw-bold mb-3">Financeiro</h2>
+            <div
+                class="w-100 d-flex flex-wrap p-4 bg-secondary-opacity rounded gap-2 gap-md-3 justify-content-between align-items-center">
+                <div class="d-flex gap-4">
+                    <button
+                        class="d-flex gap-2 align-items-center justify-content-center me-auto py-1 px-3 bg-tertiary rounded mb-2 mb-md-0">
+                        <img src="../assets/AiOutlinePlus.png" width="20" height="20" alt="" />
+                        <p class="p-0 m-0">Adicionar</p>
+                    </button>
+                    <button
+                        class="d-flex gap-2 align-items-center justify-content-center me-auto py-1 px-3 bg-tertiary rounded mb-2 mb-md-0">
+                        <img src="../assets/filter-icon.png" alt="" />
+                        <p class="p-0 m-0">Filtros</p>
+                    </button>
+                </div>
+                <div class="d-flex gap-4">
+                    <button
+                        class="d-flex gap-2 align-items-center justify-content-center me-auto py-1 px-3 bg-tertiary rounded mb-2 mb-md-0">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" class="bi bi-upload mr-2"
+                            viewBox="0 0 16 16">
+                            <path
+                                d="M.5 9.9a.5.5 0 0 1 .5.5v2.5a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1v-2.5a.5.5 0 0 1 1 0v2.5a2 2 0 0 1-2 2H2a2 2 0 0 1-2-2v-2.5a.5.5 0 0 1 .5-.5" />
+                            <path
+                                d="M7.646 1.146a.5.5 0 0 1 .708 0l3 3a.5.5 0 0 1-.708.708L8.5 2.707V11.5a.5.5 0 0 1-1 0V2.707L5.354 4.854a.5.5 0 1 1-.708-.708z" />
+                        </svg>
+                        Importar dados
+                    </button>
+                    <button
+                        class="d-flex gap-2 align-items-center justify-content-center me-auto py-1 px-3 bg-tertiary rounded mb-2 mb-md-0">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor"
+                            class="bi bi-download" viewBox="0 0 16 16">
+                            <path
+                                d="M.5 9.9a.5.5 0 0 1 .5.5v2.5a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1v-2.5a.5.5 0 0 1 1 0v2.5a2 2 0 0 1-2 2H2a2 2 0 0 1-2-2v-2.5a.5.5 0 0 1 .5-.5" />
+                            <path
+                                d="M7.646 11.854a.5.5 0 0 0 .708 0l3-3a.5.5 0 0 0-.708-.708L8.5 10.293V1.5a.5.5 0 0 0-1 0v8.793L5.354 8.146a.5.5 0 1 0-.708.708z" />
+                        </svg>
+                        Exportar CSV
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Cards -->
+        <div class="row gap-4 cards-container">
+            <div class="col-12 col-md-4">
+                <div class="py-3 px-4 card-bg-green d-flex flex-column gap-3 h-100">
+                    <div class="d-flex align-items-center justify-content-between">
+                        <span class="fs-4 fw-bold">Ganhos</span>
+                        <i class="card-icon p-3 w-auto rounded-circle ratio ratio-1x1 overflow-hidden">
+                            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" fill="currentColor"
+                                class="p-1 card-text-green">
+                                <path fill-rule="evenodd"
+                                    d="M9.808 4.057a.75.75 0 0 1 .92-.527l3.116.849a.75.75 0 0 1 .528.915l-.823 3.121a.75.75 0 0 1-1.45-.382l.337-1.281a23.484 23.484 0 0 0-3.609 3.056.75.75 0 0 1-1.07.01L6 8.06l-3.72 3.72a.75.75 0 1 1-1.06-1.061l4.25-4.25a.75.75 0 0 1 1.06 0l1.756 1.755a25.015 25.015 0 0 1 3.508-2.85l-1.46-.398a.75.75 0 0 1-.526-.92Z"
+                                    clip-rule="evenodd" />
+                            </svg>
+                        </i>
+                    </div>
+                    <h3 class="fs-1 fw-bolder card-text-green">18.291,91</h3>
+                </div>
+            </div>
+
+            <div class="col-12 col-md-4">
+                <div class="py-3 px-4 card-bg-red d-flex flex-column gap-3 h-100">
+                    <div class="d-flex align-items-center justify-content-between">
+                        <span class="fs-4 fw-bold">Gastos</span>
+                        <i class="card-icon p-3 w-auto rounded-circle ratio ratio-1x1 overflow-hidden">
+                            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" fill="currentColor"
+                                class="p-1 card-text-red">
+                                <path fill-rule="evenodd"
+                                    d="M1.22 4.22a.75.75 0 0 1 1.06 0L6 7.94l2.761-2.762a.75.75 0 0 1 1.158.12 24.9 24.9 0 0 1 2.718 5.556l.729-1.261a.75.75 0 0 1 1.299.75l-1.591 2.755a.75.75 0 0 1-1.025.275l-2.756-1.591a.75.75 0 1 1 .75-1.3l1.097.634a23.417 23.417 0 0 0-1.984-4.211L6.53 9.53a.75.75 0 0 1-1.06 0L1.22 5.28a.75.75 0 0 1 0-1.06Z"
+                                    clip-rule="evenodd" />
+                            </svg>
+                        </i>
+                    </div>
+                    <h3 class="fs-1 fw-bolder card-text-red">12.534,41</h3>
+                </div>
+            </div>
+
+            <div class="col-12 col-md-4">
+                <div class="py-3 px-4 card-bg-blue d-flex flex-column gap-3 h-100">
+                    <div class="d-flex align-items-center justify-content-between">
+                        <span class="fs-4 fw-bold">Saldo Final</span>
+                        <i class="card-icon p-3 w-auto rounded-circle ratio ratio-1x1 overflow-hidden">
+                            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" fill="currentColor"
+                                class="p-1 card-text-blue">
+                                <path fill-rule="evenodd"
+                                    d="M8.75 2.5a.75.75 0 0 0-1.5 0v.508a32.661 32.661 0 0 0-4.624.434.75.75 0 0 0 .246 1.48l.13-.021-1.188 4.75a.75.75 0 0 0 .33.817A3.487 3.487 0 0 0 4 11c.68 0 1.318-.195 1.856-.532a.75.75 0 0 0 .33-.818l-1.25-5a31.31 31.31 0 0 1 2.314-.141V12.012c-.882.027-1.752.104-2.607.226a.75.75 0 0 0 .213 1.485 22.188 22.188 0 0 1 6.288 0 .75.75 0 1 0 .213-1.485 23.657 23.657 0 0 0-2.607-.226V4.509c.779.018 1.55.066 2.314.14L9.814 9.65a.75.75 0 0 0 .329.818 3.487 3.487 0 0 0 1.856.532c.68 0 1.318-.195 1.856-.532a.75.75 0 0 0 .33-.818L12.997 4.9l.13.022a.75.75 0 1 0 .247-1.48 32.66 32.66 0 0 0-4.624-.434V2.5ZM3.42 9.415a2 2 0 0 0 1.16 0L4 7.092l-.58 2.323ZM12 9.5a2 2 0 0 1-.582-.085L12 7.092l.58 2.323A2 2 0 0 1 12 9.5Z"
+                                    clip-rule="evenodd" />
+                            </svg>
+                        </i>
+                    </div>
+                    <h3 class="fs-1 fw-bolder card-text-blue">5.757,5</h3>
+                </div>
+            </div>
+        </div>
+
+        <div class="h-auto">
+            <div class="d-flex flex-column w-auto bg-tertiary p-3 rounded-top">
+                <span class="fs-5 fw-bold">Transações recentes</span>
+                <span>Suas ultimas 10 transações registradas</span>
+            </div>
+            <div class="d-flex flex-column gap-3 p-3 h-auto bg-tertiary-opacity rounded-bottom"
+                id="transactions-container">
+                <div class="d-flex flex-wrap gap-2 bg-red p-3 align-items-center rounded">
+                    <i>
+                        <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor"
+                            class="bi bi-circle-fill card-text-red" viewBox="0 0 16 16">
+                            <circle cx="8" cy="8" r="8" />
+                        </svg>
+                    </i>
+                    <span class="flex-grow-1 fw-bolder">Transferencia PIX</span>
+                    <span class="fw-bold">-2.421,00</span>
+                </div>
+                <div class="d-flex flex-wrap gap-2 bg-green p-3 align-items-center rounded">
+                    <i>
+                        <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor"
+                            class="bi bi-circle-fill card-text-green" viewBox="0 0 16 16">
+                            <circle cx="8" cy="8" r="8" />
+                        </svg>
+                    </i>
+                    <span class="flex-grow-1 fw-bolder">Transferencia PIX</span>
+                    <span class="fw-bold">1.315,12</span>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <div class="fale-conosco">
+        <div id="chat-ball" class="rounded-circle bg-success d-flex align-items-center justify-content-center">
+            <img src="../assets/support-logo.png" alt="Suporte" class="logo" />
+        </div>
+
+        <div id="chat-content" class="card shadow p-3 fade-in">
+            <button type="button" class="btn-close float-end" aria-label="Fechar" id="close-chat"></button>
+            <h5 class="mt-2">Precisa de ajuda?</h5>
+            <p>Fale conosco e tire suas dúvidas!</p>
+            <a href="faleConosco.html" class="btn btn-success">Iniciar conversa</a>
+        </div>
+    </div>
+</body>
+
+</html>
