@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="pt-br">
 
 <head>
   <meta charset="UTF-8" />
@@ -46,120 +46,179 @@
 
   <div class="container py-5">
     <main class="mx-auto" style="max-width: 1200px">
-      <h1 class="mb-4 fw-bold text-center">Fale Conosco</h1>
-      <p class="text-muted mb-4 text-center">
-        Entre em contato conosco através do formulário abaixo. Responderemos o
-        mais breve possível.
-      </p>
+      <!-- Header Section -->
+      <div class="text-center mb-5">
+        <h1 class="display-4 fw-bold mb-3">
+          <i class="bi bi-chat-dots-fill text-success me-3"></i>Fale Conosco
+        </h1>
+        <p class="lead text-muted mb-4">
+          Estamos aqui para ajudar! Entre em contato conosco através do formulário abaixo.
+        </p>
+        <div class="alert alert-info d-inline-flex align-items-center mb-0" role="alert">
+          <i class="bi bi-info-circle-fill me-2"></i>
+          <span>Responderemos o mais breve possível, geralmente em até 24 horas.</span>
+        </div>
+      </div>
 
-      <div class="row justify-content-center">
-        <div class="col-lg-8">
-          <div class="card card-custom">
-            <div class="card-body p-4">
+      <div class="row g-4 justify-content-center">
+        <!-- Formulário -->
+        <div class="col-lg-8 col-xl-7">
+          <div class="card shadow-lg border-0 rounded-4">
+            <div class="card-header bg-success bg-gradient text-white py-4 rounded-top-4">
+              <h3 class="card-title mb-0 fw-bold">
+                <i class="bi bi-pencil-square me-2"></i>Envie sua Mensagem
+              </h3>
+            </div>
+            <div class="card-body p-4 p-md-5">
               <form class="needs-validation" novalidate id="contactForm">
-                <div class="mb-3">
-                  <label for="nomeCompleto" class="form-label fw-semibold">
-                    Nome completo <span class="text-danger">*</span>
-                  </label>
-                  <input type="text" class="form-control" id="nomeCompleto" placeholder="Digite seu nome completo"
-                    required />
-                  <div class="invalid-feedback">
-                    Por favor, insira seu nome completo.
-                  </div>
-                </div>
-
-                <div class="mb-3">
-                  <label for="emailContato" class="form-label fw-semibold">
-                    Email <span class="text-danger">*</span>
-                  </label>
-                  <input type="email" class="form-control" id="emailContato" placeholder="seuemail@exemplo.com"
-                    required />
-                  <div class="invalid-feedback">
-                    Por favor, insira um email válido.
-                  </div>
-                </div>
-
-                <div class="mb-3">
-                  <label for="assunto" class="form-label fw-semibold">
-                    Assunto <span class="text-danger">*</span>
-                  </label>
-                  <input type="text" class="form-control" id="assunto" placeholder="Qual o assunto da sua mensagem?"
-                    required />
-                  <div class="invalid-feedback">
-                    Por favor, insira o assunto da mensagem.
-                  </div>
-                </div>
-
-                <div class="mb-3">
-                  <label for="mensagem" class="form-label fw-semibold">
-                    Mensagem <span class="text-danger">*</span>
-                  </label>
-                  <textarea class="form-control" id="mensagem" rows="5" placeholder="Digite sua mensagem aqui..."
-                    minlength="10" required></textarea>
-                  <div class="invalid-feedback">
-                    Por favor, insira uma mensagem com pelo menos 10
-                    caracteres.
-                  </div>
-                  <div class="form-text">Mínimo de 10 caracteres.</div>
-                </div>
-
-                <div class="mb-3">
-                  <div class="form-check">
-                    <input class="form-check-input" type="checkbox" id="aceitoTermos" required />
-                    <label class="form-check-label" for="aceitoTermos">
-                      Aceito os
-                      <a href="#" class="text-primary-green">Termos de Serviço</a>
-                      e as
-                      <a href="#" class="text-primary-green">Políticas de Privacidade</a>
+                <div class="row g-3">
+                  <div class="col-12">
+                    <label for="nomeCompleto" class="form-label fw-bold">
+                      <i class="bi bi-person-fill text-success me-2"></i>Nome completo 
                       <span class="text-danger">*</span>
                     </label>
+                    <input type="text" class="form-control form-control-lg" id="nomeCompleto" 
+                      placeholder="Digite seu nome completo" required />
                     <div class="invalid-feedback">
-                      Você deve aceitar os termos para continuar.
+                      Por favor, insira seu nome completo.
                     </div>
                   </div>
-                </div>
 
-                <button type="submit" class="btn btn-primary-green btn-lg">
-                  <i class="bi bi-send me-2"></i> Enviar
-                </button>
+                  <div class="col-12">
+                    <label for="emailContato" class="form-label fw-bold">
+                      <i class="bi bi-envelope-fill text-success me-2"></i>Email 
+                      <span class="text-danger">*</span>
+                    </label>
+                    <input type="email" class="form-control form-control-lg" id="emailContato" 
+                      placeholder="seuemail@exemplo.com" required />
+                    <div class="invalid-feedback">
+                      Por favor, insira um email válido.
+                    </div>
+                  </div>
+
+                  <div class="col-12">
+                    <label for="assunto" class="form-label fw-bold">
+                      <i class="bi bi-tag-fill text-success me-2"></i>Assunto 
+                      <span class="text-danger">*</span>
+                    </label>
+                    <input type="text" class="form-control form-control-lg" id="assunto" 
+                      placeholder="Qual o assunto da sua mensagem?" required />
+                    <div class="invalid-feedback">
+                      Por favor, insira o assunto da mensagem.
+                    </div>
+                  </div>
+
+                  <div class="col-12">
+                    <label for="mensagem" class="form-label fw-bold">
+                      <i class="bi bi-chat-text-fill text-success me-2"></i>Mensagem 
+                      <span class="text-danger">*</span>
+                    </label>
+                    <textarea class="form-control" id="mensagem" rows="6" 
+                      placeholder="Digite sua mensagem aqui..." minlength="10" required></textarea>
+                    <div class="invalid-feedback">
+                      Por favor, insira uma mensagem com pelo menos 10 caracteres.
+                    </div>
+                    <div class="form-text">
+                      <i class="bi bi-info-circle me-1"></i>Mínimo de 10 caracteres.
+                    </div>
+                  </div>
+
+                  <div class="col-12">
+                    <div class="form-check p-3 bg-light rounded-3">
+                      <input class="form-check-input" type="checkbox" id="aceitoTermos" required />
+                      <label class="form-check-label" for="aceitoTermos">
+                        Aceito os
+                        <a href="#" class="text-success fw-bold text-decoration-none">Termos de Serviço</a>
+                        e as
+                        <a href="#" class="text-success fw-bold text-decoration-none">Políticas de Privacidade</a>
+                        <span class="text-danger">*</span>
+                      </label>
+                      <div class="invalid-feedback">
+                        Você deve aceitar os termos para continuar.
+                      </div>
+                    </div>
+                  </div>
+
+                  <div class="col-12 mt-4">
+                    <button type="submit" class="btn btn-success btn-lg w-100 py-3 fw-bold shadow-sm">
+                      <i class="bi bi-send-fill me-2"></i>Enviar Mensagem
+                    </button>
+                  </div>
+                </div>
               </form>
             </div>
           </div>
         </div>
 
-        <div class="col-lg-4">
-          <div class="card card-custom">
+        <!-- Informações de Contato -->
+        <div class="col-lg-4 col-xl-5">
+          <div class="card shadow-lg border-0 rounded-4 mb-4">
+            <div class="card-header bg-primary bg-gradient text-white py-4 rounded-top-4">
+              <h3 class="card-title mb-0 fw-bold">
+                <i class="bi bi-telephone-fill me-2"></i>Informações de Contato
+              </h3>
+            </div>
             <div class="card-body p-4">
-              <h5 class="card-title mb-4">Informações de Contato</h5>
-
-              <div class="mb-4">
-                <div class="d-flex align-items-start mb-3">
-                  <i class="bi bi-envelope-fill text-primary-green fs-5 me-3"></i>
-                  <div>
-                    <div class="fw-semibold">Email</div>
-                    <div class="text-muted small">
-                      suporte@agroconnect.com.br
-                    </div>
+              <div class="d-flex align-items-start mb-4 p-3 bg-light rounded-3">
+                <div class="flex-shrink-0">
+                  <div class="bg-success bg-gradient rounded-circle p-3 d-inline-flex align-items-center justify-content-center">
+                    <i class="bi bi-envelope-fill text-white fs-5"></i>
                   </div>
                 </div>
+                <div class="flex-grow-1 ms-3">
+                  <h6 class="fw-bold mb-1 text-uppercase small">Email</h6>
+                  <a href="mailto:suporte@agroconnect.com.br" class="text-decoration-none text-success fw-semibold">
+                    suporte@agroconnect.com.br
+                  </a>
+                </div>
+              </div>
 
-                <div class="d-flex align-items-start mb-3">
-                  <i class="bi bi-telephone-fill text-primary-green fs-5 me-3"></i>
-                  <div>
-                    <div class="fw-semibold">Telefone</div>
-                    <div class="text-muted small">(11) 91010-1833</div>
+              <div class="d-flex align-items-start mb-4 p-3 bg-light rounded-3">
+                <div class="flex-shrink-0">
+                  <div class="bg-success bg-gradient rounded-circle p-3 d-inline-flex align-items-center justify-content-center">
+                    <i class="bi bi-telephone-fill text-white fs-5"></i>
                   </div>
                 </div>
+                <div class="flex-grow-1 ms-3">
+                  <h6 class="fw-bold mb-1 text-uppercase small">Telefone</h6>
+                  <a href="tel:+5511910101833" class="text-decoration-none text-success fw-semibold">
+                    (11) 91010-1833
+                  </a>
+                </div>
+              </div>
 
-                <div class="d-flex align-items-start">
-                  <i class="bi bi-clock-fill text-primary-green fs-5 me-3"></i>
-                  <div>
-                    <div class="fw-semibold">Horário de Atendimento</div>
-                    <div class="text-muted small">
-                      Segunda a Sexta: 8h às 18h
-                    </div>
+              <div class="d-flex align-items-start mb-4 p-3 bg-light rounded-3">
+                <div class="flex-shrink-0">
+                  <div class="bg-success bg-gradient rounded-circle p-3 d-inline-flex align-items-center justify-content-center">
+                    <i class="bi bi-clock-fill text-white fs-5"></i>
                   </div>
                 </div>
+                <div class="flex-grow-1 ms-3">
+                  <h6 class="fw-bold mb-1 text-uppercase small">Horário de Atendimento</h6>
+                  <p class="text-muted mb-0 fw-semibold">Segunda a Sexta: 8h às 18h</p>
+                  <span class="badge bg-secondary mt-1">Sábado e Domingo: Fechado</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Card Adicional -->
+          <div class="card shadow border-0 rounded-4">
+            <div class="card-body p-4 text-center">
+              <div class="mb-3">
+                <i class="bi bi-headset text-success" style="font-size: 3rem;"></i>
+              </div>
+              <h5 class="fw-bold mb-3">Precisa de Ajuda Imediata?</h5>
+              <p class="text-muted mb-3">
+                Nossa equipe está pronta para atendê-lo durante o horário comercial.
+              </p>
+              <div class="d-grid gap-2">
+                <button class="btn btn-outline-success fw-bold">
+                  <i class="bi bi-whatsapp me-2"></i>WhatsApp
+                </button>
+                <button class="btn btn-outline-primary fw-bold">
+                  <i class="bi bi-chat-dots me-2"></i>Chat Online
+                </button>
               </div>
             </div>
           </div>
@@ -167,10 +226,26 @@
       </div>
     </main>
   </div>
-  <div class="modal-message">
-    <div id="succes-message">
-      <img src="../assets/checkGIF.gif" width="100px" height="100px" />
-      <h3>Mensagem enviada com sucesso!</h3>
+  <!-- Modal de Sucesso -->
+  <div class="modal fade" id="successModal" tabindex="-1" aria-labelledby="successModalLabel" aria-hidden="true" data-bs-backdrop="static" data-bs-keyboard="false">
+    <div class="modal-dialog modal-dialog-centered">
+      <div class="modal-content border-0 shadow-lg rounded-4">
+        <div class="modal-body text-center p-5">
+          <div class="mb-4">
+            <img src="../assets/checkGIF.gif" width="120" height="120" alt="Sucesso" class="rounded-circle" />
+          </div>
+          <h3 class="fw-bold text-success mb-3">
+            <i class="bi bi-check-circle-fill me-2"></i>Mensagem Enviada com Sucesso!
+          </h3>
+          <p class="text-muted mb-4">
+            Recebemos sua mensagem e entraremos em contato em breve.
+          </p>
+          <div class="alert alert-success d-inline-block mb-0" role="alert">
+            <i class="bi bi-clock-history me-2"></i>
+            <strong>Prazo de resposta:</strong> Até 24 horas úteis
+          </div>
+        </div>
+      </div>
     </div>
   </div>
 </body>
