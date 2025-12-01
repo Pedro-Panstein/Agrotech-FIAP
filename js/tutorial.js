@@ -5,7 +5,7 @@ document.addEventListener("DOMContentLoaded", () => {
   const iframe = document.getElementById("tutorialFrame");
 
   if (!jaAssistiu || jaAssistiu === "false") {
-    iframe.src = "https://www.youtube.com/embed/SEU_VIDEO_AQUI";
+    iframe.src = "https://www.youtube.com/watch?v=nZSm9ohrRm0";
 
     modal.classList.add("open");
   }
@@ -22,7 +22,7 @@ document.addEventListener("DOMContentLoaded", () => {
 
   document.getElementById("btnReverTutorial").addEventListener("click", () => {
     modal.classList.add("open");
-    iframe.src = "https://www.youtube.com/embed/SEU_VIDEO_AQUI";
+    iframe.src = "https://www.youtube.com/watch?v=nZSm9ohrRm0";
   });
 
   function fecharModal() {
